@@ -7,7 +7,7 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'Home.html'),
+        main: resolve(__dirname, 'index.html'),
         pageI: resolve(__dirname, 'Urgen & Penting.html'),
         pageII: resolve(__dirname, 'Tidak Urgen & Penting.html'),
         pageIII: resolve(__dirname, 'Urgen & Tidak Penting.html'),
