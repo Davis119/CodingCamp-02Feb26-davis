@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+.prioritas-tugas {
+  @apply text-center font-bold text-2xl mb-4;
+}
+
+h4 {
+  @apply text-xl pl-[1%] font-semibold; 
+}
+
+.list-tugas {
+  @apply flex flex-row mt-[1.8%];
+}
+
+span {
+  @apply font-['Times_New_Roman'];
+}
+
+.deskripsi-tugas {
+  @apply text-lg pl-[4.2%];
+}
+
+.deskripsi-waktu {
+  @apply text-xl pl-[3.9%] font-medium;
+}
+
+.card {
+        background-color: #dfe1ed;
+        display: grid;
+        grid-template-columns: 1fr;
+        border-radius: 12px;
+        padding: 16px;
+        margin-top: 20px;
+        margin-left: auto;
+        margin-right: auto;
+        max-width: 768px;
+        display: none;
+        }
